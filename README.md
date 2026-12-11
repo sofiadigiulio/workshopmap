@@ -177,4 +177,5 @@ This template was scaffolded and auto-generated with Claude Code (Fable 5.2 and 
 
 ## Membri del gruppo
 Darío Rodríguez Martín
+
 Sofia Di Giulio
