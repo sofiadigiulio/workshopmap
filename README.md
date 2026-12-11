@@ -174,3 +174,6 @@ This template is adapted from [Leaflet Storymaps with Google Sheets](https://git
 ## GenAI Disclosure
 
 This template was scaffolded and auto-generated with Claude Code (Fable 5.2 and Opus 5.5 models). Full documentation of the prompts, 'reasoning', and generated outputs are available on request (I do not automatically share those to avoid putting generated text back into the world). Code and copy for the template is always reviewed and, when needed for code and almost always for copy, proofread and edited by me. 
+
+
+Darío Rodríguez Martín
