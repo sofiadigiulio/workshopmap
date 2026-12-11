@@ -19,5 +19,5 @@ Connect Markers With Lines,yes,"yes or no: draw a line from each marker to the n
 Credits,,Section heading: do not edit this row
 Author Name,Sofia and Dario,"Appears in the map credits as ""View data by..."""
 Author Email or Website,sofia.digiulio@studio.unibo.it ; dario.rodriguez@studio.unibo.it,Optional: makes the author name a link
-Author GitHub Repo Link,workshopmap,"The address of your repository: appears as ""View code"""
+Author GitHub Repo Link,https://sofiadigiulio.github.io/workshopmap,"The address of your repository: appears as ""View code"""
 Code Credit,"<a href=""https://handsondataviz.org"">HandsOnDataViz</a>",Credit for the original template: please keep
