@@ -1,4 +1,4 @@
-# Storymap template (mapping track) for Digital Humanities & Data Management per i Beni Culturali (86145, B5079, 48693) 
+# The best museums in Rome, according to users
 
 This repo is the template for the mapping track for the Digital Humanities & Data Management per i Beni Culturali (86145, B5079, 48693) class, and one of three possible tracks students can choose for the 2026/27 final exam. 
 
