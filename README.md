@@ -1,6 +1,6 @@
 # The best museums in Rome, according to users
 
-This repo is the template for the mapping track for the Digital Humanities & Data Management per i Beni Culturali (86145, B5079, 48693) class, and one of three possible tracks students can choose for the 2026/27 final exam. 
+This repo is the template for the mapping track for the Digital Humanities & Data Management per i Beni Culturali (86145, B5079, 48693) class, and one of three possible tracks students can choose for the 2026/27 final exam. In this project, our goal is for the map to showcase the best places in Rome overall, and, more specifically, the museums in Rome that have received the highest ratings from the users who have visited them.
 
 ## Overview
 
